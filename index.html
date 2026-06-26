@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PATEL SALT | Premium Agro Essentials</title>
+    <style>
+        /* Modern Reset & Eco-Friendly Theme Variables */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+
+        :root {
+            --sand-brown: #C39B6F;
+            --sand-light: #F4EBE1;
+            --earth-dark: #3E3229;
+            --env-green: #597459;
+            --bg-soft: #FAF7F2;
+            --text-main: #2D251E;
+            --white: #FFFFFF;
+        }
+
+        body {
+            background-color: var(--bg-soft);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding-bottom: 60px;
+        }
+
+        /* Hero Header Section */
+        header {
+            background: linear-gradient(rgba(62, 50, 41, 0.75), rgba(62, 50, 41, 0.5)), 
+                        url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+            color: var(--white);
+            text-align: center;
+            padding: 90px 20px;
+            border-bottom: 6px solid var(--sand-brown);
+        }
+
+        header h1 {
+            font-size: 3.2rem;
+            letter-spacing: 4px;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        header p {
+            font-size: 1.25rem;
+            color: var(--sand-light);
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        /* Container Layout */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Split Meta Layout (Owner Info & Search Panel) */
+        .meta-layout {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            margin-bottom: 60px;
+            align-items: stretch;
+        }
+
+        /* Professional Owner Card */
+        .owner {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(62, 50, 41, 0.05);
+            border-left: 5px solid var(--sand-brown);
+        }
+
+        .owner h2 {
+            color: var(--earth-dark);
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .owner p {
+            margin-bottom: 12px;
+            font-size: 1.05rem;
+            color: #5a4f46;
+        }
+
+        .owner strong {
+            color: var(--earth-dark);
+            font-weight: 600;
+        }
+
+        /* Minimalist Search Box */
+        .search-box {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(62, 50, 41, 0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid var(--sand-light);
+            border-radius: 8px;
+            font-size: 1rem;
+            color: var(--text-main);
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+
+        .search-box input:focus {
+            border-color: var(--sand-brown);
+        }
+
+        .search-box button {
+            background-color: var(--env-green);
+            color: var(--white);
+            border: none;
+            padding: 14px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.1s ease;
+        }
+
+        .search-box button:hover {
+            background-color: #445944;
+        }
+
+        .search-box button:active {
+            transform: scale(0.98);
+        }
+
+        /* Products Grid Layout */
+        .products-heading {
+            font-size: 2.2rem;
+            color: var(--earth-dark);
+            margin-bottom: 40px;
+            text-align: center;
+            position: relative;
+        }
+
+        .products-heading::after {
+            content: '';
+            display: block;
+            width: 70px;
+            height: 4px;
+            background: var(--env-green);
+            margin: 12px auto 0 auto;
+            border-radius: 2px;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 35px;
+        }
+
+        /* Upgraded Premium Product Cards */
+        .product-card {
+            background: var(--white);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 6px 25px rgba(62, 50, 41, 0.06);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 35px rgba(62, 50, 41, 0.12);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-bottom: 4px solid var(--sand-light);
+        }
+
+        .product-details {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-details h3 {
+            color: var(--earth-dark);
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+        }
+
+        .product-details p {
+            color: #6a5e55;
+            font-size: 0.98rem;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        /* Call To Action Inquire Button */
+        .btn-call {
+            display: block;
+            text-align: center;
+            background: var(--sand-brown);
+            color: var(--white);
+            text-decoration: none;
+            padding: 12px;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: background 0.3s ease;
+        }
+
+        .btn-call:hover {
+            background: var(--earth-dark);
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 850px) {
+            .meta-layout {
+                grid-template-columns: 1fr;
+            }
+            header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Environment-Friendly Header Layout -->
+    <header>
+        <h1>PATEL SALT</h1>
+        <p>Pure, Quality Salt & Natural Agricultural Staples</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- Top Metadata & Action Panel -->
+        <div class="meta-layout">
+            <!-- Professional Profile Section -->
+            <section class="owner">
+                <h2>Corporate Profile</h2>
+                <p><strong>Proprietor Name:</strong> Hemraj Jain</p>
+                <p><strong>Direct Hotline:</strong> +91 9216933170</p>
+                <p><strong>Primary Address:</strong> Newai, Tonk, Rajasthan, India</p>
+            </section>
+
+            <!-- Upgraded Navigation/Search Component -->
+            <section class="search-box">
+                <input type="search" placeholder="Search eco-products...">
+                <button>🔍 Search Inventory</button>
+            </section>
+        </div>
+
+        <!-- Dynamic Products Showcase Grid -->
+        <section class="products">
+            <h2 class="products-heading">Our Organic Offerings</h2>
+
+            <div class="products-grid">
+                <!-- Product 1: Salt -->
+                <div class="product-card">
+                    <img src="images/salt.jpg" alt="Pure white crystalline salt crystals">
+                    <div class="product-details">
+                        <h3>Premium Salt</h3>
+                        <p>High-quality, naturally processed iodized crystal salt sourced responsibly for daily domestic and industrial applications.</p>
+                        <a href="tel:9216933170" class="btn-call">Inquire Pricing</a>
+                    </div>
+                </div>
+
+                <!-- Product 2: Rice -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=600&q=80" alt="Raw unpolished long grain rice">
+                    <div class="product-details">
+                        <h3>Wholesome Rice</h3>
+                        <p>Naturally harvested, nutrient-rich premium grain rice handled using eco-friendly cultivation standards.</p>
+                        <a href="tel:9216933170" class="btn-call">Inquire Pricing</a>
+                    </div>
+                </div>
+
+                <!-- Product 3: Oil Cake -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=600&q=80" alt="Natural cold-pressed organic oil cake chunks">
+                    <div class="product-details">
+                        <h3>Nutrient-Rich Oil Cake</h3>
+                        <p>100% natural, high-protein cold-pressed oil cake variations ideal for livestock nourishment and healthy soil fertilizing.</p>
+                        <a href="tel:9216933170" class="btn-call">Inquire Pricing</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
